@@ -1,0 +1,5 @@
+{
+  "name": "ArtGrant AI",
+  "description": "An intelligent assistant that analyzes artist portfolios and automatically rewrites proposals and fills out application forms for specific residencies using Gemini 2.5.",
+  "requestFramePermissions": []
+}
